@@ -8,7 +8,7 @@ Projektant identyfikacji wizualnej i fotograf, Studio ÐysBalans, Warszawa. Proj
 
 - **[Fontripper](https://dysbalans.dev/fontripper/)**: lekki, minimalistyczny agregator fontów z parowaniem i podglądem na żywo. Działa online. [Kod](https://github.com/studiodysbalans/fontripper).
 - **[konserwer](https://github.com/studiodysbalans/konserwer)**: desktopowy konwerter WAV do MP3 i WEBM (Python, PyQt6, ffmpeg).
-- **[vibe-coding-security-review](https://github.com/studiodysbalans/vibe-coding-security-review)**: skill do audytu bezpieczeństwa i zgodności aplikacji pisanych z AI.
+- **[vibe-coding-security-review](https://github.com/studiodysbalans/vibe-coding-security-review)**: skill do przeglądu bezpieczeństwa aplikacji pisanych z AI (v0.1, w testach).
 - **[asset-license-audit](https://github.com/studiodysbalans/asset-license-audit)**: skill do sprawdzania licencji assetów przed oddaniem projektu.
 - **[voice-dna](https://github.com/studiodysbalans/voice-dna)**: metoda budowania profilu głosu autora dla asystenta AI.
 - **[notebooklm-context](https://github.com/studiodysbalans/notebooklm-context)**: protokół pamięci projektu z NotebookLM.
